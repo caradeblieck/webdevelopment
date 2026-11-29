@@ -1,0 +1,143 @@
+body {
+    width: 95%;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: auto;
+}
+
+header {
+    position: relative;
+    background-image: url("../images/bgsky3.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 200px;
+}
+
+header > p {
+    color: #0707ac;
+    font-size: 300%;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+header > p:nth-child(2) {
+    font-size: 240%;
+}
+
+header > p:first-child {
+    font-size: 300%;
+    font-weight: bold;
+}
+
+header > img {
+    position: absolute;
+    right: 250px;
+    top: 60px;
+}
+
+main {
+    flex: 3;
+    order: 1;
+}
+
+
+#introduction {
+    display: flex;
+}
+
+main img {
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    display: inline;
+}
+
+main > div > section > p {
+    background-color: white;
+    color: black;
+    text-align: justify;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    padding-right: 30px;
+}
+
+main > div > section > p > span {
+    color: blue;
+    font-weight: bold;
+    font-style: italic;
+}
+
+article {
+    background-color: #dddddd;
+    border: 1px solid #999999;
+    flex: 1;
+    order: 2;
+}
+
+article > p {
+    color: #666666;
+    font-size: 90%;
+    padding: 10px;
+}
+
+article h3 {
+    color: white;
+    font-size: 120%;
+    background-color: blue;
+    text-align: center;
+}
+#container {
+    display: flex;
+}
+
+main figure {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #999999;
+    margin: 0
+}
+.foto img {
+    border: 1px dashed #999999;
+    padding: 10px;
+    width: 180px;
+    height: 180px;
+    margin: 20px;
+    background-color: white;
+}
+
+footer:not(#copyright) {
+    display: flex;
+    background-color: #666666;
+}
+
+footer > section {
+    color: white;
+    line-height: 2em;
+    margin-left: 120px;
+}
+
+footer > section > ul a {
+    color: white;
+}
+
+footer:first-child {
+    padding-left: 120px;
+    flex: 1;
+}
+
+footer:last-child {
+    flex: 2;
+}
+
+footer a:hover {
+    color: red;
+}
+
+#copyright{
+    background-color: white;
+    text-align: center;
+    color: black;
+    width: 100%;
+    margin:0;
+}
