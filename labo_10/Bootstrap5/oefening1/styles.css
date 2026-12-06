@@ -1,0 +1,13 @@
+[class*="col"] {
+    background-color: #dadce3;
+    border: white solid 5px;
+    height: 50px;
+    text-align: center;
+}
+
+.row > [class*="col-"]:nth-child(2) {
+    background-color: #a9aeb5;
+}
+article {
+    text-align: center ;
+}

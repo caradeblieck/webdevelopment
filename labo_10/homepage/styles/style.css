@@ -1,0 +1,53 @@
+body {
+    background-color: #f2e8d6;
+    max-width: 90%;
+    margin: auto;
+    padding-bottom: 10px;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.container-fluid {
+    padding: 10px;
+}
+
+h1 {
+    font-size: 40px;
+    color: #FA699E;
+}
+
+h2 {
+    font-size: 25px;
+    color: #f695b8;
+}
+h2 {
+    margin-bottom: 1rem;
+}
+
+hr {
+    border: 2px dashed #cca35a;
+    margin-bottom: 2px;
+    margin-top: 2px;
+}
+
+a {
+    font-style: italic;
+    text-decoration: none;
+    color: #46b5d1;
+}
+
+a:hover {
+    color: #158ba8;
+    font-weight: bolder;
+    text-decoration: underline;
+}
+
+img {
+    border-radius: 20%;
+    border: 5px dotted #f695b8;
+}
+
+#profiel-foto {
+    height: 200px;
+    border-radius: 100%;
+}
+

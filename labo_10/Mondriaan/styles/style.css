@@ -1,0 +1,65 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.container-fluid {
+    height: 100%;
+    padding: 0;
+}
+
+.container-fluid [class*="col-"] {
+    padding: 0;
+}
+
+.row {
+    margin: 0;
+}
+
+.links-boven, .rechts-onder {
+    display: flex;
+    flex-direction: column;
+}
+
+.links-boven > div, .rechts-onder > div {
+    flex: 1;
+}
+
+.bovenste {
+    height: 75%;
+    border-bottom: 8px solid #000;
+}
+
+.onderste {
+    height: 25%;
+}
+
+.wit {
+    background-color: white;
+}
+
+.rood {
+    background-color: red;
+    border-left: 8px solid #000;
+}
+
+.blauw {
+    background-color: darkblue;
+    border-right: 8px solid #000;
+}
+
+.geel {
+    background-color: yellow;
+}
+
+.lijn-onder  {
+    border-bottom: 8px solid #000;
+}
+
+.lijn-rechts {
+    border-right: 8px solid #000;
+}
