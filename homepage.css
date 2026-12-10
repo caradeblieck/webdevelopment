@@ -87,3 +87,19 @@ img {
     border-radius: 20%;
     border: 5px dotted #f695b8;
 }
+
+#logo {
+    height: 250px;
+    width: auto;
+    border: none;
+    display: block;
+    margin: 0 auto;
+}
+
+.left {
+    text-align: left;
+}
+
+.right {
+    text-align: right;
+}
