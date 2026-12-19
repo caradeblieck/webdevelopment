@@ -1,0 +1,131 @@
+*:not(nav, img){
+    padding: 10px;
+}
+
+body {
+    background-color: #333;
+    font-size: 1em;
+    font-family: Helvetica, sans-serif;
+    margin: 5px auto;
+    border: 5px solid white;
+    width: 95%;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #ddaa00;
+}
+
+header a {
+    color: #ddaa00;
+}
+
+nav {
+    display: flex;
+    background-color: #ccc;
+    padding: 5px 2px;
+    justify-content: center;
+}
+
+nav a {
+    margin: 0 5px;
+    border: 1px solid #000;
+    background-color: white;
+    color: #ddaa00;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+}
+
+img {
+    padding: 0;
+    justify-items: center;
+    border: 2px solid white;
+    display: block;
+    width: 100%;
+}
+
+main {
+    background-color: grey;
+}
+
+section {
+    margin: 5px;
+}
+
+section a {
+    border: 1px solid #333;
+}
+
+h1 {
+    margin: 0;
+    text-align: center;
+    color: #fff
+}
+
+main div {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    justify-content: center;
+}
+
+main > div > a {
+    border: #666666 solid 1px;
+    color: #666666;
+    text-align: center;
+}
+
+footer {
+    display: flex;
+    background-color: #ddaa00;
+    justify-content: center;
+    color: white;
+}
+
+footer a {
+    color: #000;
+}
+
+@media screen and (min-width: 700px) {
+    main {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+    }
+    main div {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        gap: 10px;
+    }
+
+    nav a {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        width: 100%;
+    }
+
+    main {
+        display: flex;
+        flex-direction: row;
+    }
+
+    div img {
+        padding: 0;
+        border: 2px solid white;
+    }
+
+    main > div > a {
+        text-decoration: none;
+    }
+}
+
+
